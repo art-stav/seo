@@ -120,6 +120,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .article ul,.article ol{margin:12px 0 12px 22px}
 .article li{margin:8px 0}
 .article code{background:#eef1f7;padding:2px 7px;border-radius:6px;font-size:16px}
+.article .tbl-wrap{overflow-x:auto;margin:16px 0}
+.article table{width:100%;border-collapse:collapse;font-size:16px;min-width:520px}
+.article th,.article td{border:1px solid #dde3ee;padding:10px 12px;text-align:left;vertical-align:top;line-height:1.5;color:#26303f}
+.article th{background:#eef1f7;font-weight:700}
 .note{background:var(--accent-soft);border-radius:16px;padding:18px 22px;margin:22px 0}
 .note p{margin:0;font-size:17px}
 .inline-cta{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 22px;margin:34px 0;box-shadow:var(--shadow)}
