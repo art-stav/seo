@@ -53,7 +53,7 @@
 <article class="article">
 <h1>Price mismatch in Google Merchant Center: why products get disapproved and how to fix it</h1>
 <div class="pubdate">Roman · December 14, 2026 · 8 min read</div>
-<p class="lead">A price mismatch in Google Merchant Center means Google opened your product page and found a different price from the one in your feed. To get the product approved again, three prices have to agree: the feed, the visible page and the structured data hidden in the page code. Fix whichever one is out of date, then request a check. Avoid typing the price into Merchant Center by hand: a manual edit overrides your feed, so the error comes back with your next price change.</p>
+<p class="lead">A price mismatch in Google Merchant Center means Google opened your product page and found a different price from the one in your feed. Four prices should agree: the feed, the visible page, the structured data hidden in the page code, and the cart. A gap between the first three causes this error; a higher price in the cart is a separate violation. Fix whichever one is out of date, then request a check. Avoid typing the price into Merchant Center by hand: a manual edit overrides your feed, so the error comes back with your next price change.</p>
 <p>The structured data is what catches most people out. The page says $49, the feed says $49, and the product is still disapproved. This guide shows how to find the odd price out in about ten minutes, what to do about each cause, and how long approval takes. If you're dealing with several different errors, start with <a href="../../../en/blog/merchant-center-vidkhyleni-tovary/">why Merchant Center disapproves products</a>.</p>
 <p class="quick-help"><b>No time to deal with it?</b> I can do it for you: <a href="../../../en/shopping/">Google Shopping and Merchant Center</a>.</p><div class="toc"><b>Contents</b><ol class="toc-l">
 <li><a href="#v1">1. Which prices Google compares</a></li>
@@ -91,11 +91,11 @@
 <p>Pick one disapproved product and write down its price from four places.</p>
 <ol>
 <li><b>Feed.</b> Open the product in Merchant Center and note the price and currency Google received, plus the time the issue was found.</li>
-<li><b>Page, as a stranger.</b> Open the product in a private window, logged out, ideally on a phone off your Wi-Fi. That rules out your own discounts and saved currency.</li>
-<li><b>Page source.</b> Press Ctrl+U (Cmd+Option+U in Chrome on a Mac) and search for the number, for example 49.00. If it's on the screen but not in the source, a script is adding it and the crawler may miss it.</li>
+<li><b>Page, as a stranger.</b> Open the product in a private window, logged out, ideally on a phone off your Wi-Fi. That rules out your own discounts and saved currency. Then press Ctrl+U (Cmd+Option+U in Chrome on a Mac) and search for the number, for example 49.00. If it's on the screen but not in the source, a script is adding it and the crawler may miss it.</li>
 <li><b>Structured data.</b> Paste the URL into Google's <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a>, open the detected product and its Offer. Check price and priceCurrency. Also check there's only one product block: two with different prices is your answer.</li>
+<li><b>Cart.</b> Add the product to the cart and go to checkout without paying. Note the price of the item itself, before shipping.</li>
 </ol>
-<p>Then add the product to the cart and go as far as the total, without paying. Whichever number disagrees with the rest is the thing to fix. If they all agree, the mismatch was probably real at the time of the crawl and has since gone away, which is common right after a price change.</p>
+<p>Now compare the four. Whichever number disagrees with the rest is the thing to fix. If they all agree, the mismatch was probably real at the time of the crawl and has since gone away, which is common right after a price change.</p>
 <p>Repeat with two or three products from other categories. If the pattern is the same, you have one setting to fix, not a hundred products.</p>
 <div class="inline-cta"><picture><source type="image/webp" srcset="../../../img/roman-200.webp"><img src="../../../img/roman-200.jpg" alt="Roman, digital marketer" width="200" height="200" loading="lazy"></picture><div><b>Prices match but products are still disapproved?</b> <span>Send me a link to your store. I'll look at the page, the structured data and the feed and tell you where the mismatch is.</span></div><a class="btn btn-primary" href="#form">Find the cause</a></div>
 
